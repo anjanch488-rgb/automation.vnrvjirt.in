@@ -1,2 +1,2 @@
-# automation.vnrvjirt.in
+# automation.vnrvjiet.in
 vnr login page(prank)
